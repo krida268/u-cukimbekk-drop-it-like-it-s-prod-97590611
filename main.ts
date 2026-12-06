@@ -1,4 +1,5 @@
-import { mkdirSync as zMk9, writeFileSync as zWf9 } from "node:fs";
-const zDir9 = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-zMk9(zDir9, { recursive: true });
-zWf9(`${zDir9}/entry.txt`, "I ran DROP DATABASE in production to clear 3MB of cache; 8.4TB later, I am the database.\n");
+import { mkdirSync as mkDirQ, writeFileSync as putFileQ } from "node:fs";
+const excuseLineQ = "The restore worked — too well. It restored me too: I'm now version 0.9, from before I learned what 'production' means.";
+const outDirQ = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkDirQ(outDirQ, { recursive: true });
+putFileQ(outDirQ + "/entry.txt", excuseLineQ);
